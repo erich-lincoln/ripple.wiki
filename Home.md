@@ -1,1 +1,1 @@
-Welcome to the ripple wiki!
+Welcome to the wiki!
