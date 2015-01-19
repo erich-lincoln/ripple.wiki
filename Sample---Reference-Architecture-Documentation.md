@@ -1,7 +1,5 @@
 ## Purpose
-The purpose of this page is to outline a reference architecture leveraging Ripple to conduct payment processing in a large financial institutional setting. 
-
-A solution may consist of domestic or internation payment processing. This document describes focuses primarily on the international scenarios.
+The purpose of this page is to outline a sample reference architecture.
 
 ## System Diagram
 This diagram highlights the traffic flow of the solution as it "hops" between each of the components in the system. Combine with the Data Flow diagram to document the detailed interactions in both the logical and physical way.
@@ -42,14 +40,6 @@ This diagram highlights the logical flow of the information to show the high lev
 
 ## Validation/Test Cases
 
-* US Domestic
-* International
-
-* Public
-* Secured
-
-* On premise
-* Cloud
 
 ## Operations and Maintenance - Server Roles
 ### Server Type A
