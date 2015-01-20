@@ -27,19 +27,19 @@ A high level payment flow leveraging Ripple.
 ## System Data Flow Diagram
 This diagram highlights the logical flow of the information to show the high level view of how and what data moves through the solution.
 
-A traditional high level system payment flow.
-
-![Block diagram of flow](http://www.officeinappropriate.com/images/ripple-systemdiagram3.jpg) 
+Implementing ripple between two of the largest banks in the US and UK would be a straight forward technical solution and could reduce operational fees and delays significantly, if they are willing to be transparent.
 
 ![Block diagram of Chase to Llyods flow](http://www.officeinappropriate.com/images/ripple-systemdiagram4.jpg) 
 
-To implement ripple at a large US bank, the following modifications would need to be added to their existing infrastructure.
+The following modifications would need to be added to their existing infrastructure.
 
 * New hosted servers with the ripple daemon.
 * These servers would need FW publication rules to the peer network servers in the Ripple community
+* Modifications to existing middleware and payment services to query ripple APIs for transaction and path information.
 * The bank must establish a reserve of XRP for ledger creation sufficient for the target volume of transactions.
 * The bank must determine which currencies they will support or if they will use XRP as a bridge currency for any authorized Market Maker.
 * The bank must create an account with a Market Maker that deals in the target currencies (if not using XRP) or publish out their existing exchange as a gateway on the network.
+* Modification of existing ledger and settlement processes to pull Ripple data into existing ledger activites including settlement and audit processes.
 * Risk must sign off on public access to transactional ledger data being seen by all members of the Ripple community.
 
 `the JSON response can be found at https://ripple.com/build/websocket-tool/#transaction_entry`
