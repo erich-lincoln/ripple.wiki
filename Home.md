@@ -21,7 +21,13 @@ A high level payment flow leveraging Ripple.
 
 ## System Data Flow Diagram
 This diagram highlights the logical flow of the information to show the high level view of how and what data moves through the solution.
- <insert diagram here>
+
+A traditional high level system payment flow.
+
+![Block diagram of flow](http://www.officeinappropriate.com/images/ripple-systemdiagram3.jpg) 
+
+![Block diagram of Chase to Llyods flow](http://www.officeinappropriate.com/images/ripple-systemdiagram4.jpg) 
+
 * Data transmitted in Internal US Bank flows
 * Data transmitted in Interface to Ripple
 
