@@ -33,7 +33,7 @@ contains ledger information for all transactions performed on the network
 
 This level of transparency may be a concern to incumbent banks that feel disclosing the full details of their transaction represents a risk to the company. Unfortunately recent changes imposed by government legistlation requires significant disclosure of information previously internalized.  
 
-Can tokenized account information fulfill legal requirements?
+_Can tokenized account information fulfill legal requirements?_
 
 * Data transmitted in Interface to FX provider
 * Data transmitted in Internal UK Bank flows
@@ -81,13 +81,13 @@ Then:
 
 *  there will be entries in ledger systems for the US Bank similar to
 
-`(Internal) FX GBP trading account	##,###,### DR	GBP Account of counterparty     	##,###,### CR`
+`(Internal) FX GBP trading account	### DR	GBP Account of counterparty     	### CR`
 
-`USD Nostro acct for UK bank USD       	##,###,### DR	(Internal) FX USD trading account	##,###,### CR`
+`USD Nostro acct for UK bank USD       	### DR	(Internal) FX USD trading account	### CR`
 
 *  there will be entries in ledger systems for the UK Bank similar to
 
-`USD Account of counterparty	##,###,### DR	USD Account in name of UK Bank (US vostro)	2,000,000 CR`
+`USD Account of counterparty	### DR	USD Account in name of UK Bank (US vostro)	### CR`
 
 Given: 
 
@@ -148,69 +148,69 @@ Then:
 *  the banks can clear, net, and settle transactions 24/7/365
 
 
-### My Unresolved Use Cases
-Given: 
+### _My Unresolved Use Cases_
+_Given: _
 
- a financial institution leverages Ripple technology 
+ _a financial institution leverages Ripple technology _
 
- and the risk/audit team has not autorized data storage of premises location
+ _and the risk/audit team has not autorized data storage of premises location_
 
-When: 
+_When: _
 
-Then: 
+_Then: _
 
-Given: 
+_Given: _
 
- a financial institution leverages Ripple technology 
+ _a financial institution leverages Ripple technology _
 
- and the risk/audit team has not autorized publication of distributed ledger data  
+ _and the risk/audit team has not autorized publication of distributed ledger data  _
 
-When: 
+_When: _
 
-Then: 
+_Then: _
 
-### Diagrams for Logical or Actual Physical Infrastructure Representations (if known)
-* Production Environment
-* Testing Environment
-* Development Environment
+_### Diagrams for Logical or Actual Physical Infrastructure Representations (if known)_
+_* Production Environment_
+_* Testing Environment_
+_* Development Environment_
 
-## Application - Server Roles
-### Server Type A
-* Associated Applications
-* Interfaces and/or Exposed Services
+_## Application - Server Roles_
+_### Server Type A_
+_* Associated Applications_
+_* Interfaces and/or Exposed Services_
 
-### Server Type B
-* Associated Applications
-* Interfaces and/or Exposed Services
-## Network/Security Requirements
-* Access Rights/Permissions
+_### Server Type B_
+_* Associated Applications_
+_* Interfaces and/or Exposed Services_
+_## Network/Security Requirements_
+_* Access Rights/Permissions_
 
-## Infrastructure - Server Roles
-### Server Type A
-* Associated Applications
-* Required software/Dependencies
-* Connectivity Requirements
-* Interfaces and/or Exposed Services
-### Server Type B
-* Associated Applications
-* Required software/Dependencies
-* Connectivity Requirements
-* Interfaces and/or Exposed Services
-## Network/Security Requirements
-* Firewall/ACL
-* Load Balancing
-* DNS
-* LDAP
+_## Infrastructure - Server Roles_
+_### Server Type A_
+_* Associated Applications_
+_* Required software/Dependencies_
+_* Connectivity Requirements_
+_* Interfaces and/or Exposed Services_
+_### Server Type B_
+_* Associated Applications_
+_* Required software/Dependencies_
+_* Connectivity Requirements_
+_* Interfaces and/or Exposed Services_
+_## Network/Security Requirements_
+_* Firewall/ACL_
+_* Load Balancing_
+_* DNS_
+_* LDAP_
 
-## Operations and Maintenance - Server Roles
-### Server Type A
-* Scheduled Jobs
-* Manual Jobs
-* Backup/Archive Strategy
-* DR Strategy
-### Server Type B
-* Scheduled Jobs
-* Manual Jobs
-* Backup/Archive Strategy
-* DR Strategy
+_## Operations and Maintenance - Server Roles_
+_### Server Type A_
+_* Scheduled Jobs_
+_* Manual Jobs_
+_* Backup/Archive Strategy_
+_* DR Strategy_
+_### Server Type B_
+_* Scheduled Jobs_
+_* Manual Jobs_
+_* Backup/Archive Strategy_
+_* DR Strategy_
 
