@@ -1,26 +1,40 @@
 ## Purpose
-The purpose of this page is to outline a reference architecture leveraging Ripple to conduct payment processing in a large financial institutional setting. 
+The purpose of this page is to outline my understanding of a reference architecture that leverages Ripple to conduct payment processing in a large financial institutional setting. This document is for discussion only and may contain incorrect assumptions or assertions. 
 
 A solution may consist of domestic or internation payment processing. This document describes focuses primarily on the international scenario.
 
 ## System Diagram
 This diagram highlights the traffic flow of the solution as it "hops" between each of the components in the system. Combine with the Data Flow diagram to document the detailed interactions in both the logical and physical way.
 
+A traditional high level system payment flow.
+
 ![Traditional Block diagram of payment flow](http://www.officeinappropriate.com/images/ripple-systemdiagram1.jpg) 
 
+A high level payment flow leveraging Ripple.
 ![With Ripple diagram of payment flow](http://www.officeinappropriate.com/images/ripple-systemdiagram2.jpg) 
 
 * RT Internal US Bank flows
-* RT Interface to Ripple
-* RT Interface to FX provider
+* RT Interface to Ripple for distributed ledger
+* RT Interface to Ripple Gateway for FX providers
 * RT Internal UK Bank flows
-* Scheduled settlement with Central Banks
+* RT Interactions with Central Banks for funding (if needed)
 
 ## System Data Flow Diagram
 This diagram highlights the logical flow of the information to show the high level view of how and what data moves through the solution.
  <insert diagram here>
 * Data transmitted in Internal US Bank flows
 * Data transmitted in Interface to Ripple
+
+contains ledger information for all transactions performed on the network
+
+`Sending US account US 	USD DR  	Liquidity Partner credit     	USD CR`
+
+`LP debit       	GBP DR  	Recieving UK account credit    	GBP CR`
+
+This level of transparency may be a concern to incumbent banks that feel disclosing the full details of their transaction represents a risk to the company. Unfortunately recent changes imposed by government legistlation requires significant disclosure of information previously internalized.  
+
+Can tokenized account information fulfill legal requirements?
+
 * Data transmitted in Interface to FX provider
 * Data transmitted in Internal UK Bank flows
 * Data transmitted in Scheduled settlement with Central Banks
@@ -99,6 +113,22 @@ Then:
 
 `LP Account for UK bank         	**##,###,### DR**	UK Bank Account with LP 	##,###,### CR`
 
+
+Given: 
+
+*  a US bank offers international payment capabilities to it's customers
+
+When: 
+
+*  the bank leverages XRP for the bridge currency
+
+Then: 
+
+*  the banks send XRP from their account wihtout having to agree upon a FX provider
+
+*  the banks do not incur a transfer fee on the network 
+
+*  the banks can continue to use their prefered currency with disregard for target currency
 
 
 Given: 
