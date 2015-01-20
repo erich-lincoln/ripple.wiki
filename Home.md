@@ -10,8 +10,13 @@ A traditional high level system payment flow.
 
 ![Traditional Block diagram of payment flow](http://www.officeinappropriate.com/images/ripple-systemdiagram1.jpg) 
 
+* Current transfer approaches require increasing large capital for nostro accounts in each target flat currency to avoid risk.
+
 A high level payment flow leveraging Ripple.
+
 ![With Ripple diagram of payment flow](http://www.officeinappropriate.com/images/ripple-systemdiagram2.jpg) 
+
+* A math-based currency like XRP allows for transactions to occur without a counter-party.
 
 * RT Internal US Bank flows
 * RT Interface to Ripple for distributed ledger
@@ -28,11 +33,18 @@ A traditional high level system payment flow.
 
 ![Block diagram of Chase to Llyods flow](http://www.officeinappropriate.com/images/ripple-systemdiagram4.jpg) 
 
-* Data transmitted into the distributed Ripple ledger contains information for all transactions performed on the network not just transactions specific to your financial institution.
+To implement ripple at a large US bank, the following modifications would need to be added to their existing infrastructure.
+
+* New hosted servers with the ripple daemon.
+* These servers would need FW publication rules to the peer network servers in the Ripple community
+* The bank must establish a reserve of XRP for ledger creation sufficient for the target volume of transactions.
+* The bank must determine which currencies they will support or if they will use XRP as a bridge currency for any authorized Market Maker.
+* The bank must create an account with a Market Maker that deals in the target currencies (if not using XRP) or publish out their existing exchange as a gateway on the network.
+* Risk must sign off on public access to transactional ledger data being seen by all members of the Ripple community.
 
 `the JSON response can be found at https://ripple.com/build/websocket-tool/#transaction_entry`
 
-This level of transparency may be a concern to incumbent banks that feel disclosing the full details of their transactions to the entire community represents a risk to the company. Specifically, although the data contained in the ripple ledger does not comprise PII data, it is considered confidential data and therefore subject to significant risk and audit concerns - specifically account number and balance.
+As data transmitted into the distributed Ripple ledger contains information for all transactions performed on the network not just transactions specific to your financial institution, this level of transparency may be a concern to incumbent banks. Full disclosure of all transactions to the entire community is seen as a risk to many companies that rely on obscurity for protection. The account and balance data contained in the ripple ledger does not comprise PII data, it is considered confidential data and therefore subject to significant risk and audit concerns that must be overcome.
 
 _How does Codius provide protection for unauthorized transactions - denying transactions outside authorized ranges to protect accounts?_
 
@@ -82,6 +94,8 @@ Then:
 
 `USD Account of counterparty	### DR	USD Account in name of UK Bank (US vostro)	### CR`
 
+*  once these transactions are respolved to the individual rippled servers, the consensus of the transaction will replicate in the ledger and be published to all the distributed nodes.
+
 Given: 
 
 *  a currency settlement happens between a major US bank and a major UK bank
@@ -105,6 +119,9 @@ Then:
 *  there will be entries in ledger systems for the UK Bank similar to
 
 `LP Account for UK bank         	**##,###,### DR**	UK Bank Account with LP 	##,###,### CR`
+
+*  once these transactions are respolved the consensus of the transaction will replicate in the ledger and be published to all distributed nodes.
+
 
 
 Given: 
