@@ -31,25 +31,22 @@ Data stored (and accessible) from Central Banks
 ## Validation/Test Cases
 
 * Person to Person - International transfer
+
 Given: 
 
- a customer with an account at a major US bank wants to "pay" someone at a major UK bank
+*  a customer with an account at a major US bank wants to "pay" someone at a major UK bank
 
 When: 
 
- both financial institutions leverage the Ripple protocol 
+*  both financial institutions leverage the Ripple protocol 
 
 Then: 
- the transaction will occur in near real-time
-
- the transaction will not flow through a central counterparty
-
- the transaction will use the liquidity partner offering the lowest exchange fees at the time of transaction
-
- the transaction will be settled using the liquidity partner with the best FX rate at the time of transaction
- each financial institution will has transparency into the settlement flow
-
- the settlement between the central banks may occur via Ripple or via RTGS system
+*  the transaction will occur in near real-time
+*  the transaction will not flow through a central counterparty
+*  the transaction will use the liquidity partner offering the lowest exchange fees at the time of transaction
+*  the transaction will be settled using the liquidity partner with the best FX rate at the time of transaction
+*  each financial institution will has transparency into the settlement flow
+*  the settlement between the central banks may occur via Ripple or via RTGS system
 
 Given: 
 
