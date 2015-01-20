@@ -32,65 +32,108 @@ Data stored (and accessible) from Central Banks
 
 * Person to Person - International transfer
 Given: 
+
  a customer with an account at a major US bank wants to "pay" someone at a major UK bank
+
 When: 
+
  both financial institutions leverage the Ripple protocol 
+
 Then: 
  the transaction will occur in near real-time
+
  the transaction will not flow through a central counterparty
+
  the transaction will use the liquidity partner offering the lowest exchange fees at the time of transaction
+
  the transaction will be settled using the liquidity partner with the best FX rate at the time of transaction
  each financial institution will has transparency into the settlement flow
+
  the settlement between the central banks may occur via Ripple or via RTGS system
 
 Given: 
+
  a currency settlement happens between a major US bank and a major UK bank
+
 When: 
+
  both financial institutions **DO NOT** leverage Ripple
+
 Then: 
+
  the US and/or UK bank must maintain existing nostro/vostro accounts in the US/UK with sufficient funds for the transfers
+
  a counter-party will be used to settle the transaction
+
  there will be entries in ledger systems for the US Bank similar to
+
 `(Internal) FX GBP trading account	##,###,### DR	GBP Account of counterparty     	##,###,### CR`
+
 `USD Nostro acct for UK bank USD       	##,###,### DR	(Internal) FX USD trading account	##,###,### CR`
 
  there will be entries in ledger systems for the UK Bank similar to
+
 `USD Account of counterparty	##,###,### DR	USD Account in name of UK Bank (US vostro)	2,000,000 CR`
 
 Given: 
+
  a currency settlement happens between a major US bank and a major UK bank
+
 When: 
+
  both financial institutions **DO** leverage Ripple
+
 Then: 
+
  the neither bank maintains nostro/vostro accounts in all target currencies to fund transfers
- an account exists with a liquidity partner to to create FX offers for the bank 
- the RIpple path-finding API returns the best FX rate for the transaction
+
+ each bank has a single account with a liquidity partner to to create FX offers for the bank 
+
+ the Ripple path-finding API returns the best FX rate for the transaction
+
  there will be entries in ledger systems for the US Bank similar to
+
 `US Bank Account with liquidity partner	##,###,### DR	LP Account for US Bank     	**##,###,### CR**`
+
  there will be entries in ledger systems for the UK Bank similar to
+
 `LP Account for UK bank         	**##,###,### DR**	UK Bank Account with LP 	##,###,### CR`
 
 
 
 Given: 
+
  a major US bank transfers funds to a major UK bank
+
 When: 
+
  both financial institutions leverage the Ripple protocol 
+
 Then: 
+
  the settlement of funds can happen in near real-time
+
  the banks normal processes for audit/reconsiliation are not altered
 
 ### My Unresolved Use Cases
 Given: 
+
  a financial institution leverages Ripple technology 
+
  and the risk/audit team has not autorized data storage of premises location
+
 When: 
+
 Then: 
 
 Given: 
+
  a financial institution leverages Ripple technology 
+
  and the risk/audit team has not autorized publication of distributed ledger data  
+
 When: 
+
 Then: 
 
 ### Diagrams for Logical or Actual Physical Infrastructure Representations (if known)
