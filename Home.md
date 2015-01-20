@@ -6,9 +6,9 @@ A solution may consist of domestic or internation payment processing. This docum
 ## System Diagram
 This diagram highlights the traffic flow of the solution as it "hops" between each of the components in the system. Combine with the Data Flow diagram to document the detailed interactions in both the logical and physical way.
 
-![Block diagram of payment flow](http://www.officeinappropriate.com/images/ripple-diagram1.jpg) 
+![Traditional Block diagram of payment flow](http://www.officeinappropriate.com/images/ripple-diagram1.jpg) 
 
-![Traditional diagram of payment flow](http://www.officeinappropriate.com/images/ripple-diagram2.jpg) 
+![With Ripple diagram of payment flow](http://www.officeinappropriate.com/images/ripple-diagram2.jpg) 
 
 * RT Internal US Bank flows
 * RT Interface to Ripple
