@@ -38,16 +38,6 @@ _How does Codius provide protection for unauthorized transactions - denying tran
 
 _Can tokenized account information fulfill legal requirements on ledger_entry and transaction_entry?_
 
-* Data transmitted in Interface to FX provider
-* Data transmitted in Internal UK Bank flows
-* Data transmitted in Scheduled settlement with Central Banks
-
-* Data stored (and accessible) from US Bank
-* Data stored (and accessible) from Ripple
-* Data stored (and accessible) from FX provider
-* Data stored (and accessible) from UK Bank
-* Data stored (and accessible) from Central Banks
-
 ## Validation/Test Cases
 
 * Person to Person - International transfer
