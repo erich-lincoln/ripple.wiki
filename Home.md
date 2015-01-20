@@ -7,26 +7,26 @@ A solution may consist of domestic or internation payment processing. This docum
 This diagram highlights the traffic flow of the solution as it "hops" between each of the components in the system. Combine with the Data Flow diagram to document the detailed interactions in both the logical and physical way.
  <insert diagram here>
 
-RT Internal US Bank flows
-RT Interface to Ripple
-RT Interface to FX provider
-RT Internal UK Bank flows
-Scheduled settlement with Central Banks
+* RT Internal US Bank flows
+* RT Interface to Ripple
+* RT Interface to FX provider
+* RT Internal UK Bank flows
+* Scheduled settlement with Central Banks
 
 ## System Data Flow Diagram
 This diagram highlights the logical flow of the information to show the high level view of how and what data moves through the solution.
  <insert diagram here>
-Data transmitted in Internal US Bank flows
-Data transmitted in Interface to Ripple
-Data transmitted in Interface to FX provider
-Data transmitted in Internal UK Bank flows
-Data transmitted in Scheduled settlement with Central Banks
+* Data transmitted in Internal US Bank flows
+* Data transmitted in Interface to Ripple
+* Data transmitted in Interface to FX provider
+* Data transmitted in Internal UK Bank flows
+* Data transmitted in Scheduled settlement with Central Banks
 
-Data stored (and accessible) from US Bank
-Data stored (and accessible) from Ripple
-Data stored (and accessible) from FX provider
-Data stored (and accessible) from UK Bank
-Data stored (and accessible) from Central Banks
+* Data stored (and accessible) from US Bank
+* Data stored (and accessible) from Ripple
+* Data stored (and accessible) from FX provider
+* Data stored (and accessible) from UK Bank
+* Data stored (and accessible) from Central Banks
 
 ## Validation/Test Cases
 
