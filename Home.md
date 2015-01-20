@@ -28,18 +28,15 @@ A traditional high level system payment flow.
 
 ![Block diagram of Chase to Llyods flow](http://www.officeinappropriate.com/images/ripple-systemdiagram4.jpg) 
 
-* Data transmitted in Internal US Bank flows
-* Data transmitted in Interface to Ripple
+* Data transmitted into the distributed Ripple ledger contains information for all transactions performed on the network not just transactions specific to your financial institution.
 
-contains ledger information for all transactions performed on the network
+`the JSON response can be found at https://ripple.com/build/websocket-tool/#transaction_entry`
 
-`Sending US account US 	USD DR  	Liquidity Partner credit     	USD CR`
+This level of transparency may be a concern to incumbent banks that feel disclosing the full details of their transactions to the entire community represents a risk to the company. Specifically, although the data contained in the ripple ledger does not comprise PII data, it is considered confidential data and therefore subject to significant risk and audit concerns - specifically account number and balance.
 
-`LP debit       	GBP DR  	Recieving UK account credit    	GBP CR`
+_How does Codius provide protection for unauthorized transactions - denying transactions outside authorized ranges to protect accounts?_
 
-This level of transparency may be a concern to incumbent banks that feel disclosing the full details of their transaction represents a risk to the company. Unfortunately recent changes imposed by government legistlation requires significant disclosure of information previously internalized.  
-
-_Can tokenized account information fulfill legal requirements?_
+_Can tokenized account information fulfill legal requirements on ledger_entry and transaction_entry?_
 
 * Data transmitted in Interface to FX provider
 * Data transmitted in Internal UK Bank flows
