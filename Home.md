@@ -42,9 +42,26 @@ The following modifications would need to be added to their existing infrastruct
 * Modification of existing ledger and settlement processes to pull Ripple data into existing ledger activites including settlement and audit processes.
 * Risk must sign off on public access to transactional ledger data being seen by all members of the Ripple community.
 
-`the JSON response can be found at https://ripple.com/build/websocket-tool/#transaction_entry`
+![Block diagram of Regulatory and Compliance Accountability](http://www.officeinappropriate.com/images/ripple-systemdiagram5.jpg) 
+
+Reminder: Ripple provides the protocol and technology for the safe and accurate transfer of the funds, the individual banks must still provide regulatory complaince for the transactions. Rules for anti-money laundering (KYC) and government imposed restricted commerce remain the responsibility of the individual financial institutions.
+
+
+### Ripple Transaction details.
 
 As data transmitted into the distributed Ripple ledger contains information for all transactions performed on the network not just transactions specific to your financial institution, this level of transparency may be a concern to incumbent banks. Full disclosure of all transactions to the entire community is seen as a risk to many companies that rely on obscurity for protection. The account and balance data contained in the ripple ledger does not comprise PII data, it is considered confidential data and therefore subject to significant risk and audit concerns that must be overcome.
+
+`Application API JSON responses can be found at https://ripple.com/build/websocket-tool/#transaction_entry`
+
+`Gateway Service operations are referenced at https://ripple.com/build/gatewayd/ and provide detailed information on configuration and interfaces`
+
+Do to the near real-time distributed nature of the ledger, along with the primary attributes of any journal entry - account, balance, and timestamp additional data provides context to each transaction in the JSON response. 
+* To generate consensus on a good transaction, the ledger index is passed.
+* To link debits and credits across institutions, the issuer is provided (although I saw references to deprication)
+* Also to link debits and credits across institutions, the previous transaction information is included to allow you to walk the tree of associated transactions.
+* To ensure proper rollback, transaction results of success and failure.
+
+_Does the system ensure rollbacks do not charge a fee to the user for a canceled transaction - regulatory reqt? Or does that fall on process and operations to ensure?_
 
 _How does Codius provide protection for unauthorized transactions - denying transactions outside authorized ranges to protect accounts?_
 
@@ -84,7 +101,7 @@ Then:
 
 *  a counter-party will be used to settle the transaction
 
-*  there will be entries in ledger systems for the US Bank similar to
+*  there will be entries in the ledger systems for the US Bank similar to
 
 `(Internal) FX GBP trading account	### DR	GBP Account of counterparty     	### CR`
 
@@ -156,6 +173,25 @@ Then:
 *  the banks maintain a single reserve 
 
 *  the banks can clear, net, and settle transactions 24/7/365
+
+
+Given: 
+
+*  a customer cancels a transaction
+
+When: 
+
+*  the banks leverage the Ripple protocol
+
+Then: 
+
+*  the banks send XRP from their account wihtout having to agree upon a FX provider
+
+*  the banks do not incur a transfer fee on the network 
+
+*  the banks can continue to use their prefered currency with disregard for target currency
+
+
 
 
 ### _My Unresolved Use Cases_
