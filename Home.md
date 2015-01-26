@@ -27,7 +27,9 @@ A high level payment flow leveraging Ripple.
 ## System Data Flow Diagram
 This diagram highlights the logical flow of the information to show the high level view of how and what data moves through the solution.
 
-Implementing ripple between two of the largest banks in the US and UK would be a straight forward technical solution and could reduce operational fees and delays significantly, if they are willing to be transparent.
+![Block diagram of US to UK flow](http://www.officeinappropriate.com/images/ripple-systemdiagram3.jpg) 
+
+Implementing ripple between two of the largest banks in the US and UK (for example) would be a straight forward technical solution and could reduce operational fees and delays significantly, if they are willing to be transparent.
 
 ![Block diagram of Chase to Llyods flow](http://www.officeinappropriate.com/images/ripple-systemdiagram4.jpg) 
 
@@ -46,8 +48,7 @@ The following modifications would need to be added to their existing infrastruct
 
 Reminder: Ripple provides the protocol and technology for the safe and accurate transfer of the funds, the individual banks must still provide regulatory complaince for the transactions. Rules for anti-money laundering (KYC) and government imposed restricted commerce remain the responsibility of the individual financial institutions.
 
-
-### Ripple Transaction details.
+### Understanding what is in the ledger and transaction details.
 
 As data transmitted into the distributed Ripple ledger contains information for all transactions performed on the network not just transactions specific to your financial institution, this level of transparency may be a concern to incumbent banks. Full disclosure of all transactions to the entire community is seen as a risk to many companies that rely on obscurity for protection. The account and balance data contained in the ripple ledger does not comprise PII data, it is considered confidential data and therefore subject to significant risk and audit concerns that must be overcome.
 
